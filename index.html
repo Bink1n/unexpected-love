@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#d9c9b4">
+    <title>The beginning of our love story started here 💕</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="music-bar" id="musicBar">
+        <div class="music-bar-left">
+            <button class="music-play-btn" id="btnPlay">▶</button>
+            <div class="music-bar-info">
+                <span class="music-bar-song" id="playerSong">Adie - Nobya</span>
+                <span class="music-bar-artist">I-click para matugtog 🎵</span>
+            </div>
+        </div>
+        <div class="music-bar-progress" id="playerProgress">
+            <div class="music-bar-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <audio id="audioEl" src="nobya.mp3" preload="auto" loop></audio>
+
+    <!-- Floating Particles Canvas -->
+    <canvas id="floatCanvas"></canvas>
+
+    <!-- Floating Decorations -->
+    <div class="floating-container" id="floatingDecor"></div>
+
+    <!-- Cover -->
+    <div class="cover">
+        <div class="sticker" style="top:18px;left:22px;">🌸</div>
+        <div class="sticker" style="top:18px;right:22px;">💐</div>
+        <div class="sticker" style="bottom:18px;left:22px;">✨</div>
+        <div class="sticker" style="bottom:18px;right:22px;">🎀</div>
+        <div class="cover-heart">💕</div>
+        <h1>The beginning of our love story started here</h1>
+        <p class="cover-subtitle">A scrapbook of us — our memories, our moments, our forever.</p>
+        <div class="cover-divider"></div>
+    </div>
+
+    <!-- Scrapbook -->
+    <div class="scrapbook">
+
+        <!-- Photo Gallery -->
+        <div class="gallery-section reveal">
+            <div class="sticker" style="top:14px;right:24px;transform:rotate(15deg);">📎</div>
+            <h2 class="section-title">Our Moments Together</h2>
+
+            <div class="upload-note">
+                From November 1 to December 31, 2024
+                The time when I got to know you and started falling for you.
+            </div>
+
+            <div class="gallery-grid">
+                <div class="photo-card">
+                    <img src="pic1.jpg" alt="Photo 1">
+                    <p class="photo-caption">Ang una nating date ☕</p>
+                </div>
+                <div class="photo-card">
+                    <img src="pic2.jpg" alt="Photo 2">
+                    <p class="photo-caption">Smile mo, fave ko 💖</p>
+                </div>
+                <div class="photo-card">
+                    <img src="pic3.jpg" alt="Photo 2">
+                    <p class="photo-caption">Tamad na araw natin 🛋️</p>
+                </div>
+                <div class="photo-card">
+                    <img src="pic4.jpg" alt="Photo 2">
+                    <p class="photo-caption">Adventure mode ✨</p>
+                </div>
+                <div class="photo-card">
+                    <img src="pic5.jpg" alt="Photo 2">
+                    <p class="photo-caption">Lagi kang masaya 🌸</p>
+                </div>
+                <div class="photo-card">
+                    <img src="pic6.jpg" alt="Photo 2">
+                    <p class="photo-caption">Ikaw ang maasim🏡</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Letter -->
+        <div class="letter-section reveal">
+            <div class="sticker" style="top:16px;right:28px;transform:rotate(10deg);">🌹</div>
+            <div class="letter-content">
+                <h2 class="section-title">A Letter For You</h2>
+                <p class="letter-salutation">Mahal ko,</p>
+                <p class="letter-body">Sana alam mo simula nung nakilala kita ikaw kumumpleto sakin.
+
+                    November 1, 2024 eto yung panahon na nag ka kilala tayo.
+
+                    dito nag simula lahat kung pano tayo nagyon.
+
+                    November 1, to December 1, 2024 itong memory natin na to, kasi dito nag start lahat lahat.
+                    dito nag simula ang unexpected na pag kikita natin,
+                    Sobrang espesyal sakin neto kasi eto yung yung time na nag ka kilala tayo.
+
+                    Sabi nga nila, unexpected love is the best, and ikaw yung hindi ko inaasahan na darating sa buhay ko,
+                    Bago matapos 2024 may pa habol pa unexpected talaga pag kakakilala natin.
+
+                    ikaw yung pinaka the best na dumating sa buhay ko bago matapos ang taon.
+                    tandaan mo simula nung nakilala kita never nabaling attention ko sa iba, ikaw lang ginusto ko wala nang iba.
+
+                    ikaw pinaka maganda para sakin, walang papantay sa sobrang ganda mo!
+
+                    mahal na mahal kita sa kahit anong sitwasyon at pag subok na dumating satin lagi nating pipiliin ang isat-isa.
+
+                    I LOVE YOU ALWAYS BABY KOOOOOOOOOOOOOO😍😘🥰
+
+                    </p>
+                <p class="letter-closing">— Forever kitang mahal 💕</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Para sayo lang to lahat!
+        <div class="footer-hearts">
+            <span>💕</span><span>❤️</span><span>💕</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
